@@ -197,23 +197,29 @@ class S1GrpcClient(
         // 2. Set scootermode to serv
         shell("setprop persist.ola.security.scootermode serv", 15L)
 
-        // 3. Prepare and run bind mount script
+        // 3. Bind our key onto the keyfile adbd actually reads, keeping Ola's key, then restart
+        // adbd so it rereads it. MoveOS on Android 13 reads keys only from /adbkeymoveos3_pub_prod:
+        // /data/misc/adb/adb_keys exists there too but adbd ignores it, so the root keyfile goes
+        // first. Older MoveOS falls back to the /data/misc/adb files.
         val bindScript = """#!/system/bin/sh
-if [ -f /data/misc/adb/adbkeymoveos3_pub_prod ]; then
-    T=/data/misc/adb/adbkeymoveos3_pub_prod
-elif [ -f /data/misc/adb/adb_keys ]; then
-    T=/data/misc/adb/adb_keys
-else
-    T=/adbkeymoveos3_pub_prod
-fi
-mount | grep -q " ${'$'}T " && umount "${'$'}T"
-mount --bind /data/local/tmp/adb_keys_mine "${'$'}T" || exit 1
+MINE=/data/local/tmp/adb_keys_mine
+C=/data/local/tmp/adb_comb
+T=/adbkeymoveos3_pub_prod
+[ -f "${'$'}T" ] || T=/data/misc/adb/adbkeymoveos3_pub_prod
+[ -f "${'$'}T" ] || T=/data/misc/adb/adb_keys
+mount | grep -q " ${'$'}T " && umount "${'$'}T" 2>/dev/null
+cat "${'$'}T" > "${'$'}C" 2>/dev/null
+printf '\n' >> "${'$'}C"
+cat "${'$'}MINE" >> "${'$'}C"
+mount --bind "${'$'}C" "${'$'}T" || exit 1
 echo "bound ${'$'}T"
+setprop ctl.restart adbd
+sleep 3
 """.trimIndent()
 
         push(bindScript.toByteArray(StandardCharsets.UTF_8), "/data/local/tmp/bind_key.sh")
         shell("chmod 755 /data/local/tmp/bind_key.sh", 15L)
-        val (status, out) = shell("sh /data/local/tmp/bind_key.sh", 20L)
+        val (status, out) = shell("sh /data/local/tmp/bind_key.sh", 25L)
         return (status in 0..1 && out.contains("bound"))
     }
 
