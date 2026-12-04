@@ -1,4 +1,4 @@
-# 🛵 S1Mods - Open-Source Infotainment Utility for MoveOS
+# 🛵 S1Mods - Infotainment Utility for MoveOS
 
 [![Target OS](https://img.shields.io/badge/MoveOS-≥%204.0.5%20(4.0.5%20%26%20Above)-green.svg)](#supported-vehicles--compatibility-matrix)
 [![Head Unit OS](https://img.shields.io/badge/Head%20Unit-Android%2010%20%7C%2013-blue.svg)](#technical-specifications)
@@ -7,7 +7,7 @@
 [![Safety](https://img.shields.io/badge/Safety-100%25%20In--Memory%20RAM%20Mount-blueviolet.svg)](#safety-reversibility--zero-flash-modification)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
-An automated, one-click open-source standalone Android application to enable wireless ADB, configure **Floating Touch Navigation (Back, Home, Settings)** and **Music Player** on MoveOS-powered infotainment units running **MoveOS 4.0.5 and above**.
+An automated, one-click standalone Android application to enable wireless ADB, configure **Floating Touch Navigation (Back, Home, Settings)** and **Music Player** on MoveOS-powered infotainment units running **MoveOS 4.0.5 and above**.
 
 Zero soldering, zero flash partition writes, and 100% reversible with a single vehicle restart.
 
@@ -161,11 +161,11 @@ ola-s1-mods/
 
 * **Dev Vikram Singh ([@itsmobsys](https://github.com/itsmobsys))** — Core reverse-engineering research on the Ola S1 `wifican` diagnostics gRPC protocol and the `scootermode`/ADB-key authorization technique in the [`ola-s1-rea`](https://github.com/itsmobsys/ola-s1-rea) project.
 * **Special thanks — Axiom ([pitzel/axiom](https://codeberg.org/pitzel/axiom), Apache-2.0)** 🤝 — for its open diagnostic, CAN telemetry and fault-detection research on Ola scooters.
-* **Lelonio** — [Square](https://github.com/Lelonio/Square), the open-source music player the bundled Music Mod is a fork of.
-* **shihabal3amri** — [DiPlay](https://github.com/shihabal3amri/DiPlay), the open-source projection app that OpenPlay is a fork of.
-* The open-source Android and automotive reverse engineering community.
+* **Lelonio** — [Square](https://github.com/Lelonio/Square), the music player the bundled Music Mod is a fork of.
+* **shihabal3amri** — [DiPlay](https://github.com/shihabal3amri/DiPlay), the projection app that OpenPlay is a fork of.
+* The Android and automotive reverse engineering community.
 
-> Open-source bundled/downloadable apps (Music Mod, Android Auto, OpenPlay) are distributed under the license of their upstream projects, with their `LICENSE`/`NOTICE` preserved.
+> bundled/downloadable apps (Music Mod, Android Auto, OpenPlay) are distributed under the license of their upstream projects, with their `LICENSE`/`NOTICE` preserved.
 >
 > **Important — SmartBall APK (`android/app/src/main/assets/smartball-latest.apk`):** This APK is **closed-source** and is **not** covered by the GPLv3 license of this repository. Anyone using, forking, or redistributing this repository must use the bundled `smartball-latest.apk` **strictly as-is, without any modification, patching, decompilation, or tampering**.
 >
@@ -177,7 +177,7 @@ ola-s1-mods/
 
 > [!IMPORTANT]
 > **LEGAL DISCLAIMER & TRADEMARK NOTICE:**
-> This repository and application are an independent, non-commercial, open-source educational utility developed by independent software enthusiasts. This project is **NOT** affiliated, associated, authorized, endorsed by, or in any way officially connected with **Ola Electric Mobility Ltd.**, **ANI Technologies Pvt. Ltd.**, or any of their subsidiaries or affiliates.
+> This repository and application are an independent, non-commercial, educational utility developed by independent software enthusiasts. This project is **NOT** affiliated, associated, authorized, endorsed by, or in any way officially connected with **Ola Electric Mobility Ltd.**, **ANI Technologies Pvt. Ltd.**, or any of their subsidiaries or affiliates.
 > 
 > *"Ola"*, *"Ola Electric"* and *"MoveOS"* are trademarks of Ola Electric Mobility Ltd. *"S1"*, *"S1 Pro"*, *"S1 Air"*, *"S1 X"*, and other model names are product designations used only descriptively to indicate compatibility — no claim of trademark ownership is made over them by Ola or by this project. Any reference to these names within this repository, documentation, or application is strictly descriptive and nominative fair use (in accordance with Section 30 of the Indian Trade Marks Act, 1999).
 > 
@@ -189,7 +189,7 @@ ola-s1-mods/
 * **Safety & Powertrain Non-Interference:** At no point does this software modify, reflash, or compromise safety-critical vehicle components such as the Motor Controller Unit (MCU), Battery Management System (BMS), accelerator/throttle mapping, or braking subsystems. All interactions are confined strictly to the userland Android infotainment head unit.
 * **No Cloud or Backend Interference:** No remote servers, telematics infrastructure, cellular eSIM services, or subscription backends are accessed, compromised, or disrupted. The app talks only to the scooter on the local network and does not use any Ola account, cloud credential, or private signing key. The app generates its own local ADB key on the connecting device.
 * **Owner's Own Device:** All operations run against a device the user owns and physically controls, over its own local network, at the owner's initiative. Any vehicle data shown (VIN, registration, telemetry) is read from the owner's own scooter for their own personal diagnostic use.
-* **Distribution & Sideloading:** This app is **not** published on the Google Play Store. It is released only as an open-source APK on GitHub for owners who choose to sideload it.
+* **Distribution & Sideloading:** This app is **not** published on the Google Play Store. It is released only as an APK on GitHub for owners who choose to sideload it.
 * **As-Is Provision:** S1Mods is provided "AS-IS", without warranties of any kind, express or implied.
 
 ---
