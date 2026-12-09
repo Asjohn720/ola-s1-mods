@@ -72,6 +72,12 @@ Watch the modded infotainment interface and floating touch navigation running li
 
 ---
 
+### SmartBall and lock screen
+
+SmartBall v1.5 says its floating controls stay hidden on passcode screens and while the display is off. v1.6 notes further lock-state fixes. If the ball still appears on the lock screen, report the scooter generation, MoveOS, SmartBall version and whether S1HMI is the selected home screen. [Issue #26](https://github.com/Asjohn720/ola-s1-mods/issues/26) · [v1.5 release notes](https://github.com/Asjohn720/ola-s1-mods/releases/tag/v1.5)
+
+---
+
 ## 📱 Supported Vehicles & Compatibility Matrix
 
 > [!IMPORTANT]
