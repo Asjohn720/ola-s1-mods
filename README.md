@@ -150,6 +150,14 @@ ola-s1-mods/
 
 ---
 
+### S1HMI source and telemetry for dashboard developers
+
+The [Android source tree](android/) builds the Kotlin phone companion. S1HMI is the separate home screen that runs on the scooter. Its implementation is absent from the [v1.7 source tree](https://github.com/Asjohn720/ola-s1-mods/tree/v1.7).
+
+The [S1HMI release notes](https://github.com/Asjohn720/ola-s1-mods/releases/tag/v1.6) identify CAN as the source of live speed, motor RPM, drive mode and battery data. This repository does not publish a read-only subscription API for third-party dashboards or a supported procedure for receiving those signals alongside the stock dashboard. Local access without a hotspot or Shizuku is also undocumented. [Integration discussion](https://github.com/Asjohn720/ola-s1-mods/issues/36)
+
+---
+
 ## 👨‍💻 Author & Contact
 
 * **Anand ([@Asjohn720](https://github.com/Asjohn720))** — Network discovery, device connection workflow, Android app architecture, and project packaging.
