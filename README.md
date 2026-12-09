@@ -42,6 +42,14 @@ All trademarks, product names, and brand references belong to their respective o
 
 ---
 
+## Troubleshooting v1.7
+
+**The OpenAuto cluster bar covers the map.** While parked, turn off OpenAuto's in-screen instrument cluster to give the map more room. A rider reported using this workaround in the [cluster bar discussion](https://github.com/Asjohn720/ola-s1-mods/issues/50#issuecomment-7463535615). It hides the cluster entirely. A smaller bar that keeps the instruments visible is still a feature request.
+
+**S1HMI stays unlocked when charging starts.** In v1.7, plugging in the charger alone does not trigger an immediate lock. Park with the side stand down and allow the normal idle-lock interval to elapse. With the stand up, idle auto-lock stays off. If the scooter still stays unlocked with the stand down, include the S1HMI version and how long you waited in the [charging issue](https://github.com/Asjohn720/ola-s1-mods/issues/41). [v1.7 release notes](https://github.com/Asjohn720/ola-s1-mods/releases/tag/v1.7)
+
+---
+
 ## 🎥 Video Demonstration (Ola S1 Pro Gen 2)
 
 Watch the modded infotainment interface and floating touch navigation running live on an **Ola S1 Pro (Gen 2)** with MoveOS:
