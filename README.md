@@ -72,6 +72,12 @@ Watch the modded infotainment interface and floating touch navigation running li
 
 ---
 
+### Charging and idle lock in S1HMI
+
+S1HMI v1.7 uses the side stand to decide whether to idle-lock. When parking to charge, lower the side stand and allow the normal idle-lock interval to elapse. Connecting the charger alone does not immediately lock the scooter. With the stand up, the scooter stays unlocked on idle. If it stays unlocked with the stand down, include the S1HMI version, stand position and elapsed time in your report. [v1.7 release notes](https://github.com/Asjohn720/ola-s1-mods/releases/tag/v1.7) · [Issue #41](https://github.com/Asjohn720/ola-s1-mods/issues/41)
+
+---
+
 ## 📱 Supported Vehicles & Compatibility Matrix
 
 > [!IMPORTANT]
