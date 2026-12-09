@@ -1,13 +1,13 @@
 # 🛵 S1Mods - Infotainment Utility for MoveOS
 
-[![Target OS](https://img.shields.io/badge/MoveOS-≥%204.0.5%20(4.0.5%20%26%20Above)-green.svg)](#supported-vehicles--compatibility-matrix)
+[![Target OS](https://img.shields.io/badge/MoveOS-see%20compatibility-green.svg)](#supported-vehicles--compatibility-matrix)
 [![Head Unit OS](https://img.shields.io/badge/Head%20Unit-Android%2010%20%7C%2013-blue.svg)](#technical-specifications)
 [![Stack](https://img.shields.io/badge/Stack-Kotlin%20Compose%20+%20ADB-brightgreen.svg)](#key-features)
 [![Protocol](https://img.shields.io/badge/Protocol-Diagnostics%20gRPC%20%28Port%2050005%29-orange.svg)](#technical-specifications)
 [![Safety](https://img.shields.io/badge/Safety-100%25%20In--Memory%20RAM%20Mount-blueviolet.svg)](#safety-reversibility--zero-flash-modification)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
-An automated, one-click standalone Android application to enable wireless ADB, configure **Floating Touch Navigation (Back, Home, Settings)** and **Music Player** on MoveOS-powered infotainment units running **MoveOS 4.0.5 and above**.
+The Kotlin companion in this repository is an automated, one-click standalone Android application to enable wireless ADB, configure **Floating Touch Navigation (Back, Home, Settings)** and **Music Player** on MoveOS-powered infotainment units running **MoveOS 4.0.5 and above**.
 
 Zero soldering, zero flash partition writes, and 100% reversible with a single vehicle restart.
 
@@ -75,12 +75,12 @@ Watch the modded infotainment interface and floating touch navigation running li
 ## 📱 Supported Vehicles & Compatibility Matrix
 
 > [!IMPORTANT]
-> **MoveOS Firmware Requirement:** S1Mods is officially supported **only on MoveOS 4.0.5 and above** (including MoveOS 4.0.5+ and MoveOS 5.x). Older firmware versions (MoveOS 1.x, 2.x, 3.x, and MoveOS 4 builds below 4.0.5) are **not supported**.
+> **Check the companion version as well as the scooter firmware.** The Kotlin companion in this repository requires MoveOS 4.0.5 or later. [S1Mods Pro v1.7](https://github.com/Asjohn720/ola-s1-mods/releases/tag/v1.7) requires MoveOS 5 or later. Neither supports MoveOS 3.
 
 > [!NOTE]
 > **Display Requirement:** S1Mods requires an **Android-based 7" touchscreen head unit** with Wi-Fi connectivity. Only Ola models equipped with the 7-inch Android infotainment display are compatible.
 
-### ✅ Supported Vehicles (7" Android Touchscreen Models)
+### ✅ Kotlin Companion: Supported Vehicles (7" Android Touchscreen Models)
 
 | Vehicle Model | Display Screen | Head Unit SoC | MoveOS Version | Status |
 | :--- | :--- | :--- | :--- | :--- |
@@ -91,12 +91,14 @@ Watch the modded infotainment interface and floating touch navigation running li
 
 ### 🎛️ MoveOS Firmware Compatibility Breakdown
 
-| MoveOS Release | Compatibility | Notes |
+| Scooter firmware | Kotlin companion in this repository | S1Mods Pro v1.7 |
 | :--- | :--- | :--- |
-| **MoveOS 5.x** | ✅ **Fully Supported** | Verified with in-memory ADB authorization, Floating Touch Navigation (SmartBall), Music Mod, and projection. |
-| **MoveOS 4.0.5+** (4.0.5, 4.1.x, etc.) | ✅ **Fully Supported** | Baseline supported firmware version for all S1Mods features. |
-| **MoveOS 4.0.0 – 4.0.4** | ❌ **Not Supported** | Early MoveOS 4 builds lack required diagnostics/overlay stability. Update your scooter to MoveOS 4.0.5 or above. |
-| **MoveOS 2.x & 3.x** | ❌ **Not Supported** | Legacy firmware interfaces and older partition layouts are incompatible. |
+| MoveOS 5.x | Supported | Supported |
+| MoveOS 4.x from 4.0.5 | Supported | Unsupported |
+| MoveOS 4.0.0–4.0.4 | Unsupported | Unsupported |
+| MoveOS 3.x and earlier | Unsupported | Unsupported |
+
+There is no published MoveOS 3 Lite release. [Track the compatibility request in issue #39](https://github.com/Asjohn720/ola-s1-mods/issues/39).
 
 ### ❌ Incompatible Vehicles (Segmented LCD / Non-Android Models)
 
