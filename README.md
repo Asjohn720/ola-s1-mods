@@ -42,6 +42,12 @@ All trademarks, product names, and brand references belong to their respective o
 
 ---
 
+## OpenAuto v1.7 map visibility
+
+**The OpenAuto cluster bar covers the map.** While parked, turn off OpenAuto's in-screen instrument cluster to give the map more room. A rider reported using this workaround in the [cluster bar discussion](https://github.com/Asjohn720/ola-s1-mods/issues/50#issuecomment-7463535615). It hides the cluster entirely. A smaller bar that keeps the instruments visible is still a feature request.
+
+---
+
 ## 🎥 Video Demonstration (Ola S1 Pro Gen 2)
 
 Watch the modded infotainment interface and floating touch navigation running live on an **Ola S1 Pro (Gen 2)** with MoveOS:
